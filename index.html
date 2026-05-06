@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday — A Love Letter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Preloader with hearts -->
+  <div id="preloader" class="preloader">
+    <div class="loader-hearts">
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+    </div>
+  </div>
+
+  <!-- Cursor sparkle container -->
+  <div id="sparkle-layer" aria-hidden="true"></div>
+
+  <!-- Floating balloons and confetti canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <header class="site-nav">
+    <div class="logo">🌸</div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#gallery">Memories</a>
+      <a href="#message">Message</a>
+      <a href="#baby">Baby</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#reasons">Reasons</a>
+      <a href="#final">Final</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero full-screen">
+    <div class="hero-bg">
+      <div class="floating-hearts" aria-hidden="true"></div>
+      <div class="sparkles" aria-hidden="true"></div>
+    </div>
+    <div class="hero-content container">
+      <h1 class="hero-title">Happy Birthday to the Sweetest Anusha <span class="emoji">❤️</span></h1>
+      <p class="hero-sub">You brought happiness, warmth, and endless love into our family.</p>
+      <div class="hero-actions">
+        <button id="music-toggle" class="btn soft">Play Music</button>
+        <span id="music-status" class="music-status" aria-live="polite">Music off</span>
+        <a href="#gallery" class="scroll-indicator" aria-label="Scroll down">↓ Scroll</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Memories Gallery -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title">Our Beautiful Memories Together ✨</h2>
+      <p class="section-sub">Every photo holds a little piece of our love, laughter, and togetherness.</p>
+      <div class="gallery-grid">
+        <!-- Replace src with your own photos -->
+        <div class="polaroid"><img src="images/gallery-1.jpg" alt="memory 1"></div>
+        <div class="polaroid"><img src="images/gallery-2.jpg" alt="memory 2"></div>
+        <div class="polaroid"><img src="images/gallery-3.jpg" alt="memory 3"></div>
+        <div class="polaroid"><img src="images/gallery-4.jpg" alt="memory 4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">✕</button>
+    <img src="" alt="expanded photo">
+  </div>
+
+  <!-- Special Appreciation Message -->
+  <section id="message" class="section glass-section">
+    <div class="container">
+      <h2 class="section-title">A Heartfelt Message</h2>
+      <div class="glass-card">
+        <div class="floating-hearts-small" aria-hidden="true"></div>
+        <p class="reveal-text">
+          You are one of the kindest and most caring people in our lives.<br>
+          Your smile fills our home with positivity and joy.<br>
+          You became not only an amazing Anusha ❤️ but also a wonderful mother.<br>
+          The arrival of your little baby boy brought even more happiness and love into our family.<br>
+          He truly is the tiny charm of our home <span class="blue-heart">💙</span><br>
+          We are so lucky to have you in our lives.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Baby Boy Section -->
+  <section id="baby" class="section baby-section">
+    <div class="container">
+      <h2 class="section-title">The Little Prince of Our Home 👑</h2>
+      <p class="section-sub">Tiny hands, tiny feet, and a heart full of love.</p>
+      <div class="baby-visual">
+        <!-- Floating toys around the image -->
+        <div class="toy toy-1" aria-hidden="true">🧸</div>
+        <div class="toy toy-2" aria-hidden="true">🎈</div>
+        <div class="toy toy-3" aria-hidden="true">⭐</div>
+        <div class="toy toy-4" aria-hidden="true">🌙</div>
+        <div class="toy toy-5" aria-hidden="true">🎀</div>
+        <div class="toy toy-6" aria-hidden="true">🍼</div>
+        <div class="toy toy-7" aria-hidden="true">👶</div>
+        <div class="toy toy-8" aria-hidden="true">💙</div>
+        
+        <!-- Single centered baby photo -->
+        <div class="baby-photo-container">
+          <div class="polaroid baby-large">
+            <!-- Replace src with baby photo -->
+            <img src="images/baby.jpg" alt="precious baby">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" class="section timeline-section">
+    <div class="container">
+      <h2 class="section-title">Birthday Wishes Timeline</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="icon">👋</div>
+          <div class="content">
+            <h3>The day she joined the family</h3>
+            <p>A warm welcome and instant love.</p>
+          </div>
+          <div class="timeline-photo-wrap">
+            <img class="timeline-photo" src="images/timeline-1.jpg" alt="The day she joined the family">
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="icon">📸</div>
+          <div class="content">
+            <h3>Beautiful memories</h3>
+            <p>Countless smiles and celebrations.</p>
+          </div>
+          <div class="timeline-photo-wrap">
+            <img class="timeline-photo" src="images/timeline-2.jpg" alt="Beautiful memories">
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="icon">🤱</div>
+          <div class="content">
+            <h3>Becoming a mother</h3>
+            <p>A new chapter full of tenderness.</p>
+          </div>
+          <div class="timeline-photo-wrap">
+            <img class="timeline-photo" src="images/timeline-3.jpg" alt="Becoming a mother">
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="icon">🎉</div>
+          <div class="content">
+            <h3>Today’s birthday celebration</h3>
+            <p>All our love for you, today and always.</p>
+          </div>
+          <div class="timeline-photo-wrap">
+            <img class="timeline-photo" src="images/timeline-4.jpg" alt="Today’s birthday celebration">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reasons We Love You -->
+  <section id="reasons" class="section reasons-section">
+    <div class="container">
+      <h2 class="section-title">Reasons We Love You</h2>
+      <div class="reasons-grid">
+        <div class="reason-card"><span class="reason-emoji">💖</span><h4>Your caring nature</h4></div>
+        <div class="reason-card"><span class="reason-emoji">😁</span><h4>Your beautiful smile</h4></div>
+        <div class="reason-card"><span class="reason-emoji">🌞</span><h4>Your positivity</h4></div>
+        <div class="reason-card"><span class="reason-emoji">🤍</span><h4>The way you love everyone</h4></div>
+        <div class="reason-card"><span class="reason-emoji">🏠</span><h4>The happiness you bring</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final Emotional Section -->
+  <section id="final" class="section final-section">
+    <div class="container">
+      <div class="final-content">
+        <h2>Thank you for being such a beautiful part of our family.</h2>
+        <p>May your life always be filled with happiness, love, health, and endless smiles.<br>Happy Birthday once again <span class="emoji">💖</span></p>
+        <button class="btn big glowing">Forever Loved 🌸</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>Love youu babess <span class="footer-heart">❤️</span></p>
+  </footer>
+
+  <audio id="bg-music" loop src=""></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
